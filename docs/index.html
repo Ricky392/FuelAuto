@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Informativa sulla Privacy - FuelAuto</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #059669;
+      --border: #e2e8f0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --card: #1e293b;
+        --text: #f8fafc;
+        --muted: #94a3b8;
+        --accent: #10b981;
+        --border: #334155;
+      }
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 24px 16px;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+    }
+    h1 { margin-top: 0; color: var(--accent); }
+    h2 { margin-top: 24px; font-size: 1.15rem; }
+    p, li { color: var(--muted); }
+    .meta { font-size: 0.9rem; color: var(--muted); }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Informativa sulla Privacy — FuelAuto</h1>
+    <p class="meta">Ultimo aggiornamento: 7 dicembre 2026</p>
+
+    <p>
+      La presente informativa descrive come l'applicazione Android e Android Auto
+      <strong>FuelAuto</strong> (<code>it.fuelauto.app</code>) gestisce i dati degli utenti.
+    </p>
+
+    <h2>1. Dati sulla posizione</h2>
+    <p>
+      FuelAuto richiede l'accesso alla posizione approssimativa o precisa
+      (<code>ACCESS_COARSE_LOCATION</code> / <code>ACCESS_FINE_LOCATION</code>) esclusivamente
+      per individuare i distributori di carburante vicini all'utente su smartphone e su Android Auto.
+    </p>
+    <ul>
+      <li>Le coordinate vengono elaborate <strong>esclusivamente in locale sul dispositivo</strong> per calcolare le distanze e filtrare i risultati entro il raggio scelto.</li>
+      <li>Le ultime coordinate possono essere memorizzate localmente nelle preferenze dell'app (DataStore) per velocizzare il caricamento successivo.</li>
+      <li>La posizione <strong>non viene mai inviata</strong> a server dello sviluppatore né condivisa con terze parti, reti pubblicitarie o servizi di analisi.</li>
+      <li>L'utente può negare o revocare il permesso in qualsiasi momento dalle impostazioni di sistema (in tal caso l'app utilizza coordinate di fallback predefinite).</li>
+    </ul>
+
+    <h2>2. Connessione di rete e fonte dei dati</h2>
+    <p>
+      FuelAuto scarica esclusivamente i dataset pubblici ufficiali Open Data del
+      <strong>Ministero delle Imprese e del Made in Italy (MIMIT)</strong> da:
+    </p>
+    <ul>
+      <li><a href="https://www.mimit.gov.it/images/exportCSV/anagrafica_impianti_attivi.csv">Anagrafica impianti attivi (MIMIT)</a></li>
+      <li><a href="https://www.mimit.gov.it/images/exportCSV/prezzo_alle_8.csv">Prezzi carburanti (MIMIT)</a></li>
+    </ul>
+    <p>
+      Questi file vengono scaricati direttamente dal dispositivo e salvati nella cache locale
+      (database Room) per la consultazione rapida anche offline. Nessun dato personale o identificativo
+      del dispositivo viene allegato alle richieste HTTP verso il portale MIMIT.
+    </p>
+    <p>
+      <strong>Nota di indipendenza:</strong> FuelAuto è un'applicazione indipendente e non rappresenta,
+      non è affiliata né è approvata dal Ministero delle Imprese e del Made in Italy o da altri enti governativi.
+    </p>
+
+    <h2>3. Preferenze locali</h2>
+    <p>
+      Le impostazioni dell'utente (carburante selezionato, filtro Self-Service, raggio di ricerca e
+      tema dell'interfaccia) vengono salvate solo localmente sul dispositivo tramite Android DataStore.
+      Disinstallando l'app o cancellando i dati dell'app tutte le informazioni locali vengono eliminate.
+    </p>
+
+    <h2>4. Analytics, pubblicità e tracciamento</h2>
+    <p>
+      FuelAuto non contiene pubblicità, SDK di tracciamento, strumenti di analytics o registrazione
+      account.
+    </p>
+
+    <h2>5. Navigazione esterna</h2>
+    <p>
+      Su Android Auto, toccando "Vai a" nella scheda di un distributore, FuelAuto invia un intent di
+      navigazione standard all'app di navigazione predefinita scelta dall'utente (es. Google Maps).
+      L'uso di tale app esterna è regolato dalla rispettiva informativa sulla privacy.
+    </p>
+
+    <h2>6. Contatti</h2>
+    <p>
+      Per qualsiasi domanda o segnalazione relativa alla privacy, contattare lo sviluppatore
+      all'indirizzo email: <a href="mailto:r.pagano392@gmail.com">r.pagano392@gmail.com</a>.
+    </p>
+  </main>
+</body>
+</html>

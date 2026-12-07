@@ -1,0 +1,20 @@
+# Gradle & Android Studio
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+
+# Keystore & Release Signing Secrets (NEVER commit!)
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.pepk
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log
